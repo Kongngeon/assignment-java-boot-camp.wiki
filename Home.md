@@ -3,5 +3,5 @@ Welcome to the assignment-java-boot-camp
 * [Overview](https://github.com/Kongngeon/assignment-java-boot-camp/wiki/Overview)
 * [Flow Diagram](https://github.com/Kongngeon/assignment-java-boot-camp/wiki/Flow-Diagram) 
 * [API Document](https://github.com/Kongngeon/assignment-java-boot-camp/wiki/API-Document)
-* Database Schema
+* Entity Schema
 
