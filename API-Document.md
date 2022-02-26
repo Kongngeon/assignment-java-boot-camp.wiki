@@ -1,6 +1,6 @@
 | Method | Url | Description | Sample Valid Request Body | Sample Valid Response Body |
 | ------ | ------ | ------ | ------ | ------ |
-| GET | /products?name={product_name} | List Products by filter |  | [JSON](#) |
+| GET | /products?title={product_name} | List Products by filter |  | [JSON](#) |
 | GET | /product/:id | get product information by product id |  | [JSON](#) |
 | POST | /cart | add product to card | [JSON](#) | [JSON](#) |
 | GET | /cart/products/:user_id | List Products in cart |  | [JSON](#) |
