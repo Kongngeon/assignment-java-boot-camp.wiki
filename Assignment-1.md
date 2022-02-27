@@ -2,7 +2,7 @@
 2. Navigate to the workspace folder, such as `assignment-java-boot-camp`
 3. Run following command :  
    ```sh
-   mvn clean package && java -jar /target/api-0.0.1-SNAPSHOT.jar
+   mvnw clean package && java -jar ./target/simple-api.jar
    ```
 4. Then, Go to URL http://localhost:8080/products/all 
 if setup  was successful, you should see response from requres API to the following
