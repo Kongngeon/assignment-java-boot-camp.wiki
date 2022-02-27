@@ -8,3 +8,6 @@ Welcome to the assignment-java-boot-camp
 ### Assignment
 * [Assignment 1](https://github.com/Kongngeon/assignment-java-boot-camp/wiki/Assignment-1)
 
+### Postman
+* [API Collection](https://github.com/Kongngeon/assignment-java-boot-camp/tree/main/postman)
+
