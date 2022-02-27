@@ -1,6 +1,6 @@
 | Method | Url | Description | Sample Valid Request Body | Sample Valid Response Body |
 | ------ | ------ | ------ | ------ | ------ |
-| GET | /products?title={product_title} | List Products by filter |  | [JSON](#) |
+| GET | /products?title={product_title} | List Products by filter |  | [JSON](https://github.com/Kongngeon/assignment-java-boot-camp/blob/main/api-response/products.txt) |
 | GET | /product/:id | get product information by product id |  | [JSON](#) |
 | POST | /cart | add product to card | [JSON](#) | [JSON](#) |
 | GET | /cart/products/:user_id | List Products in cart |  | [JSON](#) |
