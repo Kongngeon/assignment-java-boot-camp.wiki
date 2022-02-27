@@ -5,3 +5,6 @@ Welcome to the assignment-java-boot-camp
 * [API Document](https://github.com/Kongngeon/assignment-java-boot-camp/wiki/API-Document)
 * [Entity Schema](https://github.com/Kongngeon/assignment-java-boot-camp/wiki/Entity-Schema)
 
+### Assignment
+* [Assignment 1](https://github.com/Kongngeon/assignment-java-boot-camp/wiki/Assignment-1)
+
