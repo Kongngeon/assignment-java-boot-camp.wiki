@@ -3,3 +3,6 @@ Table of contents
 * [Flow Diagram](https://github.com/Kongngeon/assignment-java-boot-camp/wiki/Flow-Diagram)
 * [API Document](https://github.com/Kongngeon/assignment-java-boot-camp/wiki/API-Document)
 * [Entity Schema](https://github.com/Kongngeon/assignment-java-boot-camp/wiki/Entity-Schema)
+
+Assignment
+* [Assignment 1](https://github.com/Kongngeon/assignment-java-boot-camp/wiki/Assignment-1)
